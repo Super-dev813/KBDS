@@ -1,0 +1,40 @@
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Playground</title>
+    <meta name="description" content="Playground">
+    <!--<script src="/dist/aframe-master.js"></script>-->
+	<script src="https://aframe.io/releases/1.1.0/aframe.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v6.1.1/dist/aframe-extras.min.js"></script>
+	<!--<script src="/dist/aframe-extras.min.js"></script>-->
+  </head>
+  <body>
+    <a-scene background="color: #44eeee">
+      <a-assets>
+        <a-asset-item id="room-obj" src="assets/models/test-room-2.obj"></a-asset-item>
+		<a-asset-item id="room-mtl" src="assets/models/test-room-2.mtl"></a-asset-item>
+		<a-asset-item id="ball-obj" src="assets/models/ball.obj"></a-asset-item>
+		<a-asset-item id="ball-mtl" src="assets/models/ball.mtl"></a-asset-item>
+		<a-asset-item id="picture-obj" src="assets/models/picture.obj"></a-asset-item>
+		<a-asset-item id="picture-mtl" src="assets/models/picture.mtl"></a-asset-item>
+		<a-asset-item id="room-navmesh" src="assets/models/test-room-2-navmesh.glb"></a-asset-item>
+		<img id="skydome-texture" crossorigin="anonymous" src="assets/textures/env.jpg">
+      </a-assets>
+	  
+	  <a-sky id="sky" src="#skydome-texture"></a-sky>
+	  <a-entity light="type: point" position="-2.99799 4.34642 0" id="lamp"></a-entity>
+
+      <a-entity id="room" obj-model="obj: #room-obj; mtl: #room-mtl" position="0 0 0"></a-entity>
+	  <a-entity id="ball" obj-model="obj: #ball-obj; mtl: #ball-mtl" position="0 0 0"></a-entity>
+	  <a-entity id="picture" obj-model="obj: #picture-obj; mtl: #picture-mtl" position="-3.75549 1.98929 5.14613"></a-entity>
+	  <a-entity id="navmesh-object" gltf-model="#room-navmesh" nav-mesh position="0 0 0" visible="false"></a-entity>
+	  
+	  <a-entity id="rig" keyboard-controls movement-controls="constrainToNavMesh: true" look-controls="pointerLockEnabled: true" position="0 0 0">
+		<a-entity camera position="0 1.6 0"></a-entity>
+	  </a-entity>
+	  
+	  	  
+
+    </a-scene>
+  </body>
+</html> 

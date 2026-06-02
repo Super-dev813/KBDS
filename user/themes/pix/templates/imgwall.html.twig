@@ -1,0 +1,122 @@
+{% extends 'partials/base.html.twig' %}
+
+{% block content %}
+
+<section class="portfolio-area portfolio-area-v1 light-gray-bg pt-130 pb-70" id="projects">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="section-title mb-45 wow fadeInUp">
+
+                            <h2>Featured Projects</h2>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-9">
+                        <div class="portfolio-filter-button mb-50 wow fadeInLeft">
+                            <ul class="filter-btn mb-20">
+                                <li data-filter="*" class="active">Show All</li>
+                                <li data-filter=".cat-1">Illustrations</li>
+                                <li data-filter=".cat-2">Game Design</li>
+                                <li data-filter=".cat-3">UI Design</li>
+                                <li data-filter=".cat-4">Print Design</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <p>See the complete portfolio at <a href="https://behance.net/kbds" target="_blank"><i class="fab fa-behance"></i> Behance</p>
+                    </div>
+                </div>
+                <div class="row portfolio-grid">
+                
+                {% for page in page.collection() %}
+                Tick -
+                    {{ page.content|raw }}
+                {% endfor %}
+                
+                    <div class="col-lg-4 col-md-6 col-sm-12 cat-1 portfolio-column cat-1">
+                        <div class="portfolio-item portfolio-style-one mb-55 wow fadeInUp" data-wow-delay=".1s">
+                            <div class="img-holder">
+                                <img src="{{ url('page://01.home/_featured/media/hawk.jpg')}}" alt="Img">
+                                <a target="_blank" href="https://www.behance.net/gallery/64535871/Portrait-of-Stephen-Hawking" class="portfolio-hover">
+                                    <div class="hover-content">
+                                        <i class="far fa-plus"></i>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="text">
+                                <h3 class="title"><a href="https://www.behance.net/gallery/64535871/Portrait-of-Stephen-Hawking">Custom Illustration</a></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-column cat-1">
+                        <div class="portfolio-item portfolio-style-one mb-55 wow fadeInUp" data-wow-delay=".2s">
+                            <div class="img-holder">
+                                <img src="{{ url('page://01.home/_featured/media/musk.jpg')}}" alt="Img">
+                                <a target="_blank" href="https://www.behance.net/gallery/61837283/Holy-Prophet-Elon-Musk" class="portfolio-hover img-popup">
+                                    <div class="hover-content">
+                                        <i class="far fa-plus"></i>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="text">
+                                <h3 class="title"><a href="https://www.behance.net/gallery/61837283/Holy-Prophet-Elon-Musk">Custom Illustration</a></h3>
+                               
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-column cat-2 cat-3">
+                        <div class="portfolio-item portfolio-style-one mb-55 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="img-holder">
+                                <img src="{{ url('page://01.home/_featured/media/rsp.jpg')}}" alt="Img">
+                                <a target="_blank" target="_blank" href="https://www.behance.net/gallery/26045017/RSPW-App" class="portfolio-hover img-popup">
+                                    <div class="hover-content">
+                                        <i class="far fa-plus"></i>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="text">
+                                <h3 class="title"><a href="https://www.behance.net/gallery/61837283/Holy-Prophet-Elon-Musk">Apple Watch app design</a></h3>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-column cat-4">
+                        <div class="portfolio-item portfolio-style-one mb-55 wow fadeInUp" data-wow-delay=".4s">
+                            <div class="img-holder">
+                                <img src="{{ url('page://01.home/_featured/media/sibur.jpg')}}" alt="Img">
+                                <a target="_blank" href="https://www.behance.net/gallery/20586749/Annual-Report" class="portfolio-hover img-popup">
+                                    <div class="hover-content">
+                                        <i class="far fa-plus"></i>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="text">
+                                <h3 class="title"><a href="https://www.behance.net/gallery/20586749/Annual-Report">Annual Report</a></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-column cat-2">
+                        <div class="portfolio-item portfolio-style-one mb-55 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="img-holder">
+                                <img src="{{ url('page://01.home/_featured/media/tr.jpg')}}" alt="Img">
+                                <a  target="_blank"  href="https://www.behance.net/gallery/5297057/Illustrations-for-iOS-games-summer-2012" class="portfolio-hover img-popup">
+                                    <div class="hover-content">
+                                        <i class="far fa-plus"></i>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="text">
+                                <h3 class="title"><a href="https://www.behance.net/gallery/5297057/Illustrations-for-iOS-games-summer-2012">Game Graphics</a></h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    {{ page.content|raw }}
+{% endblock %}

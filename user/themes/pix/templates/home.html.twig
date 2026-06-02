@@ -1,0 +1,26 @@
+{% extends 'partials/base.html.twig' %}
+{% set modules = page.collection() %}
+{% set offcanvas_items = page.collection('offcanvas') %}
+{% block content %}
+
+{% for module in modules %}
+    {{ module.content|raw }}
+{% endfor %}
+{% endblock %}
+{% block offcanvas %}
+<div class="panel-logo">
+    <a href="/">
+        <img src="{{ url('user://images/logo-250x100.png') }}" alt="Qempo"></a>
+</div>
+{% for item in offcanvas_items %}
+ <div class="{{ attribute(item.header, 'style-class') }}">
+    <h5 class="panel-widget-title">
+        {{ item.title }}
+    </h5>
+    <div>
+    {{ item.content|raw }}
+    </div>
+</div>
+{% endfor %}
+
+{% endblock %}

@@ -1,0 +1,64 @@
+{% block content %}
+
+<section class="portfolio-area masonry-portfolio portfolio-area-v1 light-gray-bg pt-130 pb-70" id="projects">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="section-title mb-45 wow fadeInUp">
+
+                            <h2>Featured Projects</h2>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-9">
+                        <div class="portfolio-filter-button mb-50 wow fadeInLeft">
+                            <ul class="filter-btn mb-20">
+                                <li data-filter="*" class="active">Show All</li>
+                                <li data-filter=".cat-ill">Illustrations</li>
+                                <li data-filter=".cat-vis">Visualization</li>
+                                <li data-filter=".cat-pkg">Package Design</li>
+                                <li data-filter=".cat-ads">Advertising</li>
+                                <li data-filter=".cat-brn">Branding / Logo</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="row portfolio-grid">
+                
+                {% for page in page.collection() %}
+                    <div class="col-lg-4 col-md-6 col-sm-12 cat-1 portfolio-column {{page.header.extra.category}}">
+                        <div class="portfolio-item portfolio-style-three mb-55 wow fadeInUp" data-wow-delay=".1s">
+                            <div class="img-holder">
+                                {% for image in page.media.images %}
+                                {{ image.cropZoom(400,300).html|raw }}
+                                {% endfor %}
+                                <div class="portfolio-hover">
+                                    <div class="hover-content">
+                                    {% if page.title %}
+                                        <h3 class="title">{{page.title}}</h3>
+                                    {% endif %}
+                                    {% if page.header.extra.moreinfo %}
+                                        <p>
+                                            {{ page.header.extra.moreinfo }}
+                                        </p>
+                                        {% if page.header.extra.extlink %}
+                                                <a href="{{page.header.extra.extlink}}" target="_blank">More info</a>
+                                        {% endif %}
+                                    {% endif %}
+                                    </div>
+                                 </div>
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}
+                </div>
+                <div class="row">
+                    <div class="col-lg-9">
+                        <p>See the complete portfolio at <a href="https://behance.net/kbds" target="_blank"><i class="fab fa-behance"></i> Behance</p></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+{% endblock %}

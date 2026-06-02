@@ -1,0 +1,11 @@
+state: enabled
+email: andrew@kbds.agency
+fullname: 'Andrew Sharp'
+title: Administrator
+access:
+  admin:
+    login: true
+    super: true
+  site:
+    login: true
+hashed_password: $2y$10$BJuvq1FFQnrvG15svgJHXegwMKoUWOw1D2qNBWzsmBrQPRRuCJYm2
