@@ -10,8 +10,8 @@ process:
                 <div class="row justify-content-center">
                     <div class="col-lg-8">
                         <div class="section-title text-center mb-55 fadeInDown">
-                            <h2>Most Thankful Clients</h2>
-                            <p>Totally we finished 51 projects on Upwork paltform. Our work had been nominated for a <a href="https://www.designrush.com/best-design-awards" target="_blank" style="color:#9400ff">best design</a> awards.</p>
+                            <h2>Trusted by product teams</h2>
+                            <p>We’ve helped founders and teams launch fast-moving digital products with reliable execution, thoughtful UX, and modern engineering.</p>
                         </div>
                     </div>
                 </div>

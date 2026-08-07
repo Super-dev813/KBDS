@@ -9,8 +9,10 @@ content:
         custom:
             - _title
             - _services
+            - _about
             - _clients
             - _featured
+            - _testimonials
             - _team
 offcanvas:
     items: 

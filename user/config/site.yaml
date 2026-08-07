@@ -1,4 +1,4 @@
-title: 'KBDS | Klein Bottle Design Agency'
+title: 'KBDS | Software Development Agency'
 default_lang: en
 author:
   name: 'Andrew Sharp'
@@ -7,7 +7,7 @@ taxonomies:
   - category
   - tag
 metadata:
-  description: 'Grav is an easy to use, yet powerful, open source flat-file CMS'
+  description: 'KBDS builds modern web products, digital experiences, and custom software for ambitious teams.'
 summary:
   enabled: true
   format: short

@@ -10,8 +10,8 @@ process:
                 <div class="row justify-content-center">
                     <div class="col-lg-8">
                         <div class="section-title text-center mb-55 wow fadeInUp">
-                            <h2>Creative Design Solutions</h2>
-                            <p>Our key skills and talents</p>
+                            <h2>What we deliver</h2>
+                            <p>Product-minded engineering for startups, growth-stage companies, and modern teams</p>
                         </div>
                     </div>
                 </div>
@@ -22,11 +22,11 @@ process:
                                 <img src="{{ url('page://01.home/_services/media/design-ico.png')}}">
                             </div>
                             <div class="text">
-                                <h3 class="title">Graphic Design</h3>
+                                <h3 class="title">Product Design</h3>
                                 <ul class="list-style-two">
-                                    <li>Custom Illustration</li>
-                                    <li>2D/3D Graphics</li>
-                                    <li>NFT Art</li>
+                                    <li>UX strategy</li>
+                                    <li>UI systems</li>
+                                    <li>Design prototypes</li>
                                 </ul>
 
                             </div>
@@ -38,11 +38,11 @@ process:
                               <img src="{{ url('page://01.home/_services/media/brand-ico.png')}}">
                             </div>
                             <div class="text">
-                                <h3 class="title">Product Design</h3>
+                                <h3 class="title">Web Development</h3>
                                 <ul class="list-style-two">
-                                    <li>Branding</li>
-                                    <li>Package design</li>
-                                    <li>Advertising Campaigns</li>
+                                    <li>Custom web apps</li>
+                                    <li>Frontend engineering</li>
+                                    <li>Performance optimization</li>
                                 </ul>
 
                             </div>
@@ -54,11 +54,11 @@ process:
                                 <img src="{{ url('page://01.home/_services/media/web-ico.png')}}">
                             </div>
                             <div class="text">
-                                <h3 class="title">Web</h3>
+                                <h3 class="title">Technology Consulting</h3>
                                 <ul class="list-style-two">
-                                    <li>Web Design</li>
-                                    <li>Social Media Marketing</li>
-                                    <li>Web Development</li>
+                                    <li>Architecture planning</li>
+                                    <li>Product discovery</li>
+                                    <li>Scalable delivery</li>
                                 </ul>
 
                             </div>

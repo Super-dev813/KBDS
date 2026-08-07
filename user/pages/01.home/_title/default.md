@@ -17,10 +17,10 @@ process:
                     <div class="col-lg-6">
                         <div class="hero-content">
 
-                            <h1 class="wow fadeInUp" data-wow-delay=".5s">We are nomad boutique design agency</h1>
-                            <p class="wow fadeInUp" data-wow-delay=".6s">Top rated premium Upwork contractor since 2014</p>
+                            <h1 class="wow fadeInUp" data-wow-delay=".5s">We build modern software products for ambitious teams</h1>
+                            <p class="wow fadeInUp" data-wow-delay=".6s">From product strategy and web apps to scalable platforms, we turn ideas into reliable digital experiences.</p>
 
-                            <a href="#services" class="main-btn bordered-btn btn-white arrow-btn wow fadeInUp page-scroll" data-wow-delay=".7s">View Services</a>
+                            <a href="#services" class="main-btn bordered-btn btn-white arrow-btn wow fadeInUp page-scroll" data-wow-delay=".7s">Explore Services</a>
                         </div>
                     </div>
                     <div class="col-lg-6">
